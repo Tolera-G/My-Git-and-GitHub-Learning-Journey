@@ -81,7 +81,6 @@ An Issue describes the work, while a Project helps manage the work.
 4. Choose a starting layout, such as Board.
 5. Enter a project name.
 6. Create the project.
-
 ## 8. Adding and Managing Tasks
 
 A project can contain different types of items, including:
@@ -137,3 +136,4 @@ Create a project named **Website Development Project**.
 GitHub Projects helps developers manage work more effectively by providing a central place to plan tasks, organize activities, and monitor progress.
 
 It becomes especially useful when multiple contributors are working together on a project.
+
